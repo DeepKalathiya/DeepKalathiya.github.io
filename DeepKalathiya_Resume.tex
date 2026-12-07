@@ -1,0 +1,97 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.55in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\pagenumbering{gobble}
+
+% Section headings: smaller, with a thin rule and clear space above
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+
+\setlist[itemize]{itemsep=1pt, topsep=2pt, parsep=0pt, partopsep=0pt, leftmargin=1.3em}
+
+% \entry{Left bold}{Right}{Italic subtitle (optional)}
+\newcommand{\entry}[3]{\textbf{#1}\hfill #2\ifx&#3&\else\\\textit{#3}\fi\par}
+\newcommand{\sub}[1]{\vspace{3pt}\textbf{\textit{#1}}\par}
+\newcommand{\subdate}[2]{\vspace{3pt}\textit{#1}\hfill #2\par}
+\newcommand{\gap}{\vspace{7pt}}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Deep Kalathiya}}\\[3pt]
+    \href{mailto:11deepkalathiya@gmail.com}{11deepkalathiya@gmail.com} $|$
+    +1 623-210-1375 $|$
+    Tempe, AZ $|$
+    \href{https://www.linkedin.com/in/deep-kalathiya-3a6930287/}{LinkedIn} $|$
+    \href{https://github.com/DeepKalathiya}{GitHub} $|$
+    \href{https://claude.ai/artifact/WZF5K6utPctbcoirQ2ezWK}{Portfolio}
+\end{center}
+
+\section*{Education}
+\entry{Arizona State University, Tempe, AZ}{GPA: 3.42}{}
+B.S. in Computer Science \hfill Expected December 2027\\
+\textbf{Coursework:} Operating Systems, Software Engineering, Cybersecurity, Distributed Software Development, Linear Algebra, Probability \& Statistics
+
+\section*{Technical Skills}
+\textbf{Languages:} Java, Python, JavaScript, C, C++, SQL\\
+\textbf{Frameworks \& Tools:} React, FastAPI, SQLAlchemy, Three.js, PostgreSQL, Git, Linux, Bash\\
+\textbf{AI/ML:} PyTorch, OpenCV, MediaPipe, EasyOCR, Gemini API, Prompt Engineering, Computer Vision\\
+\textbf{Security:} Web Security, Reverse Engineering, Binary Exploitation, Cryptography\\
+\textbf{Concepts:} REST APIs, Full-Stack Development, OOP, Data Structures, Testing, SDLC
+
+\section*{Experience}
+\entry{Ctruh}{May 2026 -- July 2026}{AI/ML Intern}
+\sub{FloorVision}
+\begin{itemize}
+\item Built a full-stack FastAPI + React/Three.js app turning 2D floor plans into 3D models.
+\item Integrated a pretrained CubiCasa5K deep learning model with OCR to detect rooms, walls, and doors.
+\item Engineered a CAD/DWG parsing pipeline (ACadSharp) with geometry cleanup and wall merging.
+\item Improved 3D output quality with space-aware room labeling, wall reconstruction, and diagnostics.
+\end{itemize}
+\sub{AI Size Estimator}
+\begin{itemize}
+\item Prototyped body-size estimation from photos with MediaPipe and Gemini Vision.
+\item Evaluated model reliability and documented failure modes, including $\sim$20--25 cm early error.
+\end{itemize}
+
+\gap
+\entry{Arizona State University}{}{}
+\subdate{Peer Lead}{Aug 2025 -- July 2026}
+\begin{itemize}
+\item Led interviews, training, and onboarding at a center of 80+ tutors and 20+ desk aides.
+\item Mentored a cohort of tutors through check-ins and evaluations.
+\end{itemize}
+\subdate{Subject Area Tutor}{Aug 2024 -- July 2025, July 2026 -- Present}
+\begin{itemize}
+\item Delivered 270+ hours of tutoring to 400+ students in Java, C/C++, Python, data structures, and debugging.
+\item Created learning resources and walkthroughs shared with students via ASU InScribe.
+\end{itemize}
+
+\section*{Projects}
+\entry{SafeWalk \textnormal{$|$ React, FastAPI, PostgreSQL}}{\href{https://safe-walk-two.vercel.app}{\textit{safe-walk-two.vercel.app}}}{}
+\begin{itemize}
+\item Built and deployed a full-stack web app that scores campus walking routes 0--100 by safety rather than speed.
+\item Designed a testable scoring engine combining trust-weighted hazard reports with night-time lighting exposure.
+\item Built an interactive Leaflet map UI with route sharing and safe-arrival confirmation.
+\item Shipped REST APIs with 119 automated tests and rate limiting; passed an OWASP security review.
+\end{itemize}
+
+\gap
+\entry{Wild Wild West \textnormal{$|$ JavaScript, p5.js}}{Team project}{}
+\begin{itemize}
+\item Built a browser game to help people practice fine motor skills through visual tracking and typing exercises.
+\item Implemented a real-time game loop, collision detection, keyboard input handling, and audio-visual feedback.
+\end{itemize}
+
+\gap
+\entry{Pseudo EdDiscussion \textnormal{$|$ Java}}{Course project}{}
+\begin{itemize}
+\item Built a Java discussion platform with threaded posts and role-based users using object-oriented design.
+\end{itemize}
+
+\end{document}
